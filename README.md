@@ -2,7 +2,7 @@
 
 ## SecretTV Playlist
 
-Happy Birthday Wendy Carlos!
+🎂🎂 Happy Birthday [Wendy Carlos (11/14/1939)](https://en.wikipedia.org/wiki/Wendy_Carlos)! 🎂🎂
 
 1. Secret TV Roller Coaster (intro)
 2. Escape from New York - Get a new one
@@ -19,7 +19,7 @@ Happy Birthday Wendy Carlos!
 12. Cornucopia
 13. ACME Brand Rapture Parking Device
 14. I give 'em one of DEEZ and give 'em one of DOZE
-15. Teenage Mutant Hardcore Turtles
+15. Bob Moog & Wendy Carlos Interview
 16. Masters Of The Universe 1 900 Number TV Commercial
 17. Pete n Pete Short - 24 - X-Ray Man
 18. [Rocky & Bullwinkle & Friends - S02E03 (1960)](https://en.wikipedia.org/wiki/List_of_Rocky_and_Bullwinkle_episodes#Season_2_(1960%E2%80%9361))
@@ -36,7 +36,7 @@ Happy Birthday Wendy Carlos!
 27. Pizza Planet Commercial (1984)
 28. They Live Trailer (JP Superbowl XXIII Broadcast 1989)
 29. Tim Curry - Japanese Xerox A Color Commercial (1998)
-30. WARNING SIGNS OF SATANIC BEHAVIOR
+30. Wendy Carlos interview on PBS' NOVA in 1989 
 31. Punk CD - 90s commercial
 32. A&W Family Restaurants - World's Greatest Float Maker, Snoopy (1988)
 33. [Friday the 13th -  S02E20 - "Mesmer's Bauble" (1989)](https://en.wikipedia.org/wiki/List_of_Friday_the_13th:_The_Series_episodes#Season_2_(1988%E2%80%9389))
