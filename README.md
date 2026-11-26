@@ -1,4 +1,4 @@
-# 2026/11/17 - SecretTV Playlist
+# 2026/11/26-11/27 - SecretTV Playlist
 
 ## SecretTV Playlist
 
@@ -16,7 +16,8 @@ For Thanksgiving we have our specials and parades on LOOP, Thursday through Frid
 10. 1986 Macy's Day Parade
 11. The Gobbledy Gooker makes his first appearance in WWE
 12. 1987 Macy's Day Parade
-13. MTV Beavis and Butthead Do Thanksgiving (1997)
+13. Aqua Teen Hunger Force - S02E21 - The Dressing
+14. MTV Beavis and Butthead Do Thanksgiving (1997)
 
 ## Commands and Info on SecretTVBot
 - More info on [SecretTVBot Page](https://github.com/awbored/SecretTV-Playlist/blob/main/SecretTVBot-Info.md)
