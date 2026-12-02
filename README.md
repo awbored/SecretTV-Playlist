@@ -8,7 +8,7 @@
 2. Escape from New York - Get a new one
 3. 1984 Cal Worthington Chevrolet Commercial - Sacramento - Tiger one
 4. [M.A.N.T.I.S. - S01E04 - "Cease Fire" (1994)](https://en.wikipedia.org/wiki/M.A.N.T.I.S.#Episodes)
-   - A group of teenagers addicted to an intelligence-enhancing drug kidnap the head of the company. Taylor, whose friend is part of the group, ends up hooked while looking into it.
+   - Miles discovers that an ex-girlfriend on a state visit from Africa is the target for international assassins.
 5. DiC
 6. [Maniac Mansion - S02E07 - "Ugly Like Me" (1991)](https://en.wikipedia.org/wiki/Maniac_Mansion_(TV_series)#Season_2_(1991%E2%80%9392))
 7. Artie's Workout
