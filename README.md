@@ -5,56 +5,58 @@
 1. Secret TV Roller Coaster (intro)
 2. Escape from New York - Get a new one
 3. 1984 Cal Worthington Chevrolet Commercial - Sacramento - Tiger one
-4. [M.A.N.T.I.S. - S01E05 - "Soldier of Misfortune" (1994)](https://en.wikipedia.org/wiki/M.A.N.T.I.S.#Episodes)
+4. Multiple SIDosis (1970)
+5. [M.A.N.T.I.S. - S01E05 - "Soldier of Misfortune" (1994)](https://en.wikipedia.org/wiki/M.A.N.T.I.S.#Episodes)
    - A virtual reality-controlled android soldier is sent out on a search and destroy mission against those who canceled the military project that created him.
-5. DiC
-6. [Maniac Mansion - S02E08 - "The Celebrity Visitor" (1991)](https://en.wikipedia.org/wiki/Maniac_Mansion_(TV_series)#Season_2_(1991%E2%80%9392))
-7. Artie's Workout
-8. Do the Mario
-9. Twin Peaks Georgia Coffee Commercial [FULL MINISERIES]
-10. Big Bill Hell
-11. WELDOR
-12. Lenny Dee Melodies of Love Album (1985)
-13. ACME Brand Rapture Parking Device
-14. I give 'em one of DEEZ and give 'em one of DOZE
-15. Living in the 90's CD Commercial
-16. Masters Of The Universe 1 900 Number TV Commercial
-17. Harvey Leeds - State of Shock
-18. [Rocky & Bullwinkle & Friends - S02E06 (1960)](https://en.wikipedia.org/wiki/List_of_Rocky_and_Bullwinkle_episodes#Season_2_(1960%E2%80%9361))
-19. [クレクレタコラ / Kure Kure Takora / Gimme Gimme Octopus](https://en.wikipedia.org/wiki/Kure_Kure_Takora) - D02E11
+6. DiC
+7. [Maniac Mansion - S02E08 - "The Celebrity Visitor" (1991)](https://en.wikipedia.org/wiki/Maniac_Mansion_(TV_series)#Season_2_(1991%E2%80%9392))
+8. Artie's Workout
+9. Do the Mario
+10. Twin Peaks Georgia Coffee Commercial [FULL MINISERIES]
+11. Big Bill Hell
+12. WELDOR
+13. Jan Terri - Rock N Roll Santa
+14. Lenny Dee Melodies of Love Album (1985)
+15. ACME Brand Rapture Parking Device
+16. I give 'em one of DEEZ and give 'em one of DOZE
+17. Living in the 90's CD Commercial
+18. Masters Of The Universe 1 900 Number TV Commercial
+19. Harvey Leeds - State of Shock
+20. [Rocky & Bullwinkle & Friends - S02E06 (1960)](https://en.wikipedia.org/wiki/List_of_Rocky_and_Bullwinkle_episodes#Season_2_(1960%E2%80%9361))
+21. [クレクレタコラ / Kure Kure Takora / Gimme Gimme Octopus](https://en.wikipedia.org/wiki/Kure_Kure_Takora) - D02E11
     - The Octopus sees something that he really, really wants.  And then he gets it!
-20. Australian Garfield phone ad (1987)
-21. Tales From the Darkside - Claymation Promo
-22. Star Wars Glasses at Burger King Commercial (1978)
-23. Crazy Eddie's (1985)
-24. Gonzo Guilt
-25. [Tales From the Darkside - S04E16 - "Family Reunion" (1988)](https://en.wikipedia.org/wiki/List_of_Tales_from_the_Darkside_episodes#Season_4_(1987%E2%80%931988))
+22. Australian Garfield phone ad (1987)
+23. Tales From the Darkside - Claymation Promo
+24. Star Wars Glasses at Burger King Commercial (1978)
+25. Crazy Eddie's (1985)
+26. Gonzo Guilt
+27. [Tales From the Darkside - S04E16 - "Family Reunion" (1988)](https://en.wikipedia.org/wiki/List_of_Tales_from_the_Darkside_episodes#Season_4_(1987%E2%80%931988))
     - Robert Perry (Stephen McHattie) keeps his ill son Bobby (Daniel Terrance Kelly) chained up and locked away from the world until he can be cured. Bobby's worried mother Janice (Patricia Tallman) desperately wants to be reunited with her child, so she enlists Trudy (Marilyn Rockafellow), a social worker, in an attempt to regain custody of Bobby.
-26. 70s & 80s Christmas Commercials CUT-7
-27. Pizza Planet Commercial (1984)
-28. They Live Trailer (JP Superbowl XXIII Broadcast 1989)
-29. Tim Curry - Japanese Xerox A Color Commercial (1998)
-30. Colonial Lanes Bowling - Home of Gutterman
-31. Punk CD - 90s commercial
-32. A&W Family Restaurants - World's Greatest Float Maker, Snoopy (1988)
-33. [Friday the 13th -  S02E23 - "The Maestro" (1989)](https://en.wikipedia.org/wiki/List_of_Friday_the_13th:_The_Series_episodes#Season_2_(1988%E2%80%9389))
+28. 70s & 80s Christmas Commercials CUT-7
+29. Pizza Planet Commercial (1984)
+30. They Live Trailer (JP Superbowl XXIII Broadcast 1989)
+31. Tim Curry - Japanese Xerox A Color Commercial (1998)
+32. Colonial Lanes Bowling - Home of Gutterman
+33. Punk CD - 90s commercial
+34. A&W Family Restaurants - World's Greatest Float Maker, Snoopy (1988)
+35. [Friday the 13th -  S02E23 - "The Maestro" (1989)](https://en.wikipedia.org/wiki/List_of_Friday_the_13th:_The_Series_episodes#Season_2_(1988%E2%80%9389))
     - Jack's niece, Grace, comes to town to dance for a prestigious choreographer Anton Pascola (Colm Feore), whose dancers seem prone to suicide and deadly accidents.
-34. 1-900 Party Line television commercial (1989)
-35. La Choy Dragon Grocery Store
-36. Fun Rock (1988)
-37. [The Kenny Everett Television Show - S04E03 (1986)](https://en.wikipedia.org/wiki/The_Kenny_Everett_Television_Show#Series_4_(1986))
+36. 1-900 Party Line television commercial (1989)
+37. La Choy Dragon Grocery Store
+38. Fun Rock (1988)
+39. [The Kenny Everett Television Show - S04E03 (1986)](https://en.wikipedia.org/wiki/The_Kenny_Everett_Television_Show#Series_4_(1986))
     - Guest stars: Brian Blessed, Kenneth Colley, Joe Black, Edward Duke, Lou Hirsch and John Craven; Dance troupe: Hot Gossip
-38. Phoone Tawlk (1987)
-39. Let Me Be Your Friend! 1-900 1-to-1 TV commercial (1991)
-40. Premier Discreet Connections, 1-900-Fun Babes, etc (1992)
-41. Boglins Hotline (1988)
-42. 1991 One On One 1-900 phone line television commercial.
-43. 1991 phone line ads 1-900-740-DUCK, 900-HOT-HOTT, HOT-GALS, etc
-44. [In Search Of... With Leonard Nimoy - S06E21 - "The Walls of Jericho" (1982)](https://en.wikipedia.org/wiki/In_Search_of..._(TV_series)#Season_6_(1981%E2%80%931982))
+40. Phoone Tawlk (1987)
+41. Let Me Be Your Friend! 1-900 1-to-1 TV commercial (1991)
+42. Premier Discreet Connections, 1-900-Fun Babes, etc (1992)
+43. Boglins Hotline (1988)
+44. 1991 One On One 1-900 phone line television commercial.
+45. 1991 phone line ads 1-900-740-DUCK, 900-HOT-HOTT, HOT-GALS, etc
+46. [In Search Of... With Leonard Nimoy - S06E21 - "The Walls of Jericho" (1982)](https://en.wikipedia.org/wiki/In_Search_of..._(TV_series)#Season_6_(1981%E2%80%931982))
     - The great Biblical saga is examined for evidence that the walls really did tumble down for Joshua.
-45. The Ed Sullivan Show - The Sound of Music Kids - So Long, Farewell
-46. Secret Pee-Wee - Rawr Rawr Rawr 🐊🐊🐊
-47. Undertale - Napping with Ghost (Outro & Raid out)
+47. The Ed Sullivan Show - The Sound of Music Kids - So Long, Farewell
+48. Secret Pee-Wee - Rawr Rawr Rawr 🐊🐊🐊
+49. Undertale - Napping with Ghost (Outro & Raid out)
 
 
 
