@@ -4,7 +4,7 @@
 
 The following playlist will play ON LOOP from evening of December 22nd through Christmas!
 
-Mark your calendars for the New Years Day UBUIBI & Friends Live Stream, starting at NOON Pacific on the [UBUIBI YouTube Channel](https://www.youtube.com/@ubuibi.channel)
+Also, mark your calendars for the New Years Day UBUIBI & Friends Live Stream, starting at NOON Pacific on the [UBUIBI YouTube Channel](https://www.youtube.com/@ubuibi.channel)
 
 ## SecretTV Playlist
 
