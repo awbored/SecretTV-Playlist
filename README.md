@@ -4,6 +4,8 @@
 
 The following playlist will play ON LOOP from evening of December 22nd through Christmas!
 
+Mark your calendars for the New Years Day UBUIBI & Friends Live Stream, starting at NOON Pacific on the [UBUIBI YouTube Channel](https://www.youtube.com/@ubuibi.channel)
+
 ## SecretTV Playlist
 
 1. 70s & 80s Christmas Commercials - CUT-1
@@ -92,7 +94,6 @@ The following playlist will play ON LOOP from evening of December 22nd through C
 84. My So-Called Life - S01E15 - So-Called Angels
 85. [The Berenstain Bears' Christmas Tree (NBC 1979)](https://youtu.be/XRTOzpsMDvQ)
 86. 70s & 80s Christmas Commercials - CUT-18
-87. Gremlins (The 3 Hour Rough Cut)
 88. Dinosaur Dracula Christmas Commercials
 89. Christmas Story (TNT)
 90. Muppet Songs - Ed Sullivan Show - Christmas Reindeer
