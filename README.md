@@ -35,6 +35,7 @@ Mark your calendars for the New Years Day UBUIBI & Friends Live Stream, starting
 24. Kenny & Dolly - A Christmas to Remember
 25. Santa Claus The Movie (ABC Dec 24, 1988)
 26. 70s & 80s Christmas Commercials - CUT-6
+26. [Jim Henson's The Christmas Toy (KATU 2 Portland, OR)](https://www.youtube.com/watch?v=gtQJYbTemfo)
 26. Multiple SIDosis
 27. Christmas With Dennis (1988)
 28. DVDr Party Presents - Christmas Party (2018)
