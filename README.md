@@ -16,6 +16,7 @@ Mark your calendars for the New Years Day UBUIBI & Friends Live Stream, starting
 6. Rudolph the Red Nose Reindeer, Bugs Bunny Looney Christmas Tales, Rankin Bass Twas the Night Before Christmas (CBS VHS Rip)
 7. How the Grinch Stole Christmas & Making of, with host Phil Hartman (TNT Dec, 1995)
 8. 70s & 80s Christmas Commercials - CUT-2
+8. Great White North Christmas!
 9. Pee Wee's Playhouse Christmas (CBS Dec 24, 1988)
 10. Will Vinton's A Claymation Christmas
 11. Gumby Rap (Dec 18, 1987)
@@ -34,12 +35,14 @@ Mark your calendars for the New Years Day UBUIBI & Friends Live Stream, starting
 24. Kenny & Dolly - A Christmas to Remember
 25. Santa Claus The Movie (ABC Dec 24, 1988)
 26. 70s & 80s Christmas Commercials - CUT-6
+26. Multiple SIDosis
 27. Christmas With Dennis (1988)
 28. DVDr Party Presents - Christmas Party (2018)
 29. Beavis & Butthead - S03E26 - A Very Special Christmas With Beavis and Butt-head
 30. [AD/BC: A Rock Opera (2004)](https://en.wikipedia.org/wiki/AD/BC:_A_Rock_Opera)
 31. Danger 5 - S02E01 - Merry Christmas Colonel
 32. Professor Brothers Prisoner Christmas
+33. Jan Terri - Rock N Roll Santa
 33. Space Ghost, Coast to Coast - S1E12 - A Space Ghost Christmas
 34. Danger 5 - S02E04 - A Sack of Christmas
 35. 70s & 80s Christmas Commercials - CUT-7
