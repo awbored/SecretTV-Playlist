@@ -67,6 +67,7 @@ Also, mark your calendars for the New Years Day UBUIBI & Friends Live Stream, st
 53. Nick At Nite Christmas Part 4 (01:31:59)
 54. 70s & 80s Christmas Commercials - CUT-11
 55. [John Denver and the Muppets  - A Christmas Together](https://youtu.be/kW2t9kiVv6Y) (00:49:51)
+55. [SCTV - Dusty Towne's Sexy Holiday Special (Catherine O'Hara, Andrea Martin &  John Candy)](https://www.youtube.com/watch?v=RIKYo1S43FE) (00:09:40)
 56. SCTV - The Fella That Couldn't Wait For Christmas (00:02:09)
 57. [The Pink Panther in ＂Pink Christmas＂](https://youtu.be/Dt9UPRzRCAY) (00:25:05)
 58. 70s & 80s Christmas Commercials - CUT-12
